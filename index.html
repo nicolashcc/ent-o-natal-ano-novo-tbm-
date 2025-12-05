@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magia Natalina - Panetones e Presentes</title>
+    <!-- Incluindo Tailwind CSS para estilização -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        /* Cores Temáticas de Natal */
+        :root {
+            --cor-vermelho: #C52222;
+            --cor-verde: #008000;
+            --cor-dourado: #FFD700;
+        }
+
+        /* Classes personalizadas usando as cores de Natal */
+        .bg-vermelho { background-color: var(--cor-vermelho); }
+        .text-vermelho { color: var(--cor-vermelho); }
+        .bg-verde { background-color: var(--cor-verde); }
+        .text-verde { color: var(--cor-verde); }
+        .text-dourado { color: var(--cor-dourado); }
+        .border-dourado { border-color: var(--cor-dourado); }
+        .shadow-vermelho { box-shadow: 0 10px 15px -3px rgba(197, 34, 34, 0.3), 0 4px 6px -2px rgba(197, 34, 34, 0.1); }
+
+        /* Estilo do título da loja */
+        .titulo-loja {
+            font-family: 'Great Vibes', cursive;
+            font-size: 4rem; /* 64px */
+            line-height: 1;
+            text-shadow: 3px 3px 0px var(--cor-verde), 5px 5px 0px rgba(0,0,0,0.3);
+        }
+
+        /* Estilo do corpo do texto */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #fefcfb; /* Fundo Creme Suave */
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- 1. CABEÇALHO E MENU (Incluindo Título da Loja e Login) -->
+    <header class="bg-vermelho text-white shadow-lg sticky top-0 z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col md:flex-row justify-between items-center">
+            
+            <!-- Título da Loja -->
+            <h1 class="titulo-loja text-dourado mb-2 md:mb-0">
+                Magia Natalina
+            </h1>
+
+            <!-- Navegação e Botão de Login -->
+            <nav class="flex items-center space-x-4">
+                <ul class="flex space-x-6">
+                    <li><a href="#panetones" class="hover:text-dourado transition duration-200 font-semibold">Panetones</a></li>
+                    <li><a href="#roupas" class="hover:text-dourado transition duration-200 font-semibold">Roupas</a></li>
+                    <li><a href="#frases" class="hover:text-dourado transition duration-200 font-semibold">Frases</a></li>
+                    <li><a href="#curiosidades" class="hover:text-dourado transition duration-200 font-semibold">Curiosidades</a></li>
+                </ul>
+                <!-- Opção de Login -->
+                <button onclick="alert('Funcionalidade de Login/Cadastro em desenvolvimento.')" class="bg-dourado text-vermelho font-bold py-2 px-4 rounded-full hover:bg-white transition duration-200 shadow-md">
+                    Login
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+
+        <!-- Banner Promocional -->
+        <section class="bg-verde text-white p-8 rounded-xl text-center mb-12 shadow-vermelho">
+            <h2 class="text-3xl font-extrabold text-dourado">A Doçura do Natal na Sua Mesa!</h2>
+            <p class="mt-2 text-lg">Confira nossa seleção artesanal de Panetones e Chocotones.</p>
+        </section>
+
+        <!-- 2. CARDS DE PANETONE/CHOCOTONE (8 Tipos) -->
+        <section id="panetones" class="mb-16">
+            <h2 class="text-3xl font-bold text-center text-vermelho mb-10 border-b-4 border-dourado pb-3">Nossos Panetones e Chocotones Especiais</h2>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                
+                <!-- Card 1: Panetone Tradicional -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition duration-300 border border-dourado/50">
+                    <img src="https://placehold.co/400x300/c52222/ffffff?text=Panetone+Frutas" alt="Panetone de Frutas Cristalizadas" class="w-full h-48 object-cover">
+                    <div class="p-4 text-center">
+                        <h3 class="text-xl font-bold text-verde">Panetone Clássico</h3>
+                        <p class="text-gray-600">Frutas Cristalizadas</p>
+                        <p class="text-2xl font-extrabold text-vermelho mt-2">R$ 39,90</p>
+                    </div>
+                </div>
+
+                <!-- Card 2: Chocotone Trufado -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition duration-300 border border-dourado/50">
+                    <img src="https://placehold.co/400x300/c52222/ffffff?text=Chocotone+Trufado" alt="Chocotone com Recheio Trufado" class="w-full h-48 object-cover">
+                    <div class="p-4 text-center">
+                        <h3 class="text-xl font-bold text-verde">Chocotone Trufado</h3>
+                        <p class="text-gray-600">Recheio Cremoso de Chocolate</p>
+                        <p class="text-2xl font-extrabold text-vermelho mt-2">R$ 79,50</p>
+                    </div>
+                </div>
+
+                <!-- Card 3: Panetone Pistache -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition duration-300 border border-dourado/50">
+                    <img src="https://placehold.co/400x300/c52222/ffffff?text=Panetone+Pistache" alt="Panetone Sabor Pistache" class="w-full h-48 object-cover">
+                    <div class="p-4 text-center">
+                        <h3 class="text-xl font-bold text-verde">Panetone Gourmet</h3>
+                        <p class="text-gray-600">Com Creme de Pistache</p>
+                        <p class="text-2xl font-extrabold text-vermelho mt-2">R$ 119,90</p>
+                    </div>
+                </div>
+                
+                <!-- Card 4: Chocotone Brigadeiro de Ninho -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition duration-300 border border-dourado/50">
+                    <img src="https://placehold.co/400x300/c52222/ffffff?text=Chocotone+Ninho" alt="Chocotone Brigadeiro de Ninho" class="w-full h-48 object-cover">
+                    <div class="p-4 text-center">
+                        <h3 class="text-xl font-bold text-verde">Chocotone Supremo</h3>
+                        <p class="text-gray-600">Brigadeiro de Leite Ninho</p>
+                        <p class="text-2xl font-extrabold text-vermelho mt-2">R$ 89,00</p>
+                    </div>
+                </div>
+
+                <!-- Card 5: Panetone Doce de Leite -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition duration-300 border border-dourado/50">
+                    <img src="https://placehold.co/400x300/c52222/ffffff?text=Panetone+Doce+Leite" alt="Panetone Recheado com Doce de Leite" class="w-full h-48 object-cover">
+                    <div class="p-4 text-center">
+                        <h3 class="text-xl font-bold text-verde">Panetone Argentino</h3>
+                        <p class="text-gray-600">Recheio de Doce de Leite</p>
+                        <p class="text-2xl font-extrabold text-vermelho mt-2">R$ 72,00</p>
+                    </div>
+                </div>
+
+                <!-- Card 6: Mini Chocotone -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition duration-300 border border-dourado/50">
+                    <img src="https://placehold.co/400x300/c52222/ffffff?text=Mini+Chocotone" alt="Mini Chocotone para Lembrancinhas" class="w-full h-48 object-cover">
+                    <div class="p-4 text-center">
+                        <h3 class="text-xl font-bold text-verde">Mini Chocotone</h3>
+                        <p class="text-gray-600">Perfeito para Lembrancinhas (80g)</p>
+                        <p class="text-2xl font-extrabold text-vermelho mt-2">R$ 15,00</p>
+                    </div>
+                </div>
+
+                <!-- Card 7: Panetone Vegano -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition duration-300 border border-dourado/50">
+                    <img src="https://placehold.co/400x300/c52222/ffffff?text=Panetone+Vegano" alt="Panetone Vegano de Cranberry" class="w-full h-48 object-cover">
+                    <div class="p-4 text-center">
+                        <h3 class="text-xl font-bold text-verde">Panetone Saúde</h3>
+                        <p class="text-gray-600">Vegano com Cranberry e Passas</p>
+                        <p class="text-2xl font-extrabold text-vermelho mt-2">R$ 95,00</p>
+                    </div>
+                </div>
+
+                <!-- Card 8: Chocotone Café e Cardamomo -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition duration-300 border border-dourado/50">
+                    <img src="https://placehold.co/400x300/c52222/ffffff?text=Chocotone+Cafe" alt="Chocotone Sabor Café e Cardamomo" class="w-full h-48 object-cover">
+                    <div class="p-4 text-center">
+                        <h3 class="text-xl font-bold text-verde">Chocotone Exótico</h3>
+                        <p class="text-gray-600">Café e Cardamomo</p>
+                        <p class="text-2xl font-extrabold text-vermelho mt-2">R$ 82,90</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 3. FRASES E CURIOSIDADES -->
+        <section id="frases" class="mb-16">
+            <h2 class="text-3xl font-bold text-center text-vermelho mb-10 border-b-4 border-dourado pb-3">Mensagens e Curiosidades Divertidas</h2>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                
+                <!-- Frases de Natal (10 itens) -->
+                <div class="bg-green-50 p-6 rounded-xl shadow-md border-l-4 border-verde">
+                    <h3 class="text-2xl font-semibold text-verde mb-4">10 Frases de Natal para Rir e Refletir</h3>
+                    <ul class="space-y-3 list-none p-0">
+                        <li class="flex items-start"><span class="text-dourado text-lg mr-2">⭐</span> O Papai Noel deve ser um excelente gerente de projetos. Ele entrega tudo no prazo, todos os anos!</li>
+                        <li class="flex items-start"><span class="text-dourado text-lg mr-2">⭐</span> Não estranhe se me encontrar embaixo da árvore. É que eu sou o presente perfeito!</li>
+                        <li class="flex items-start"><span class="text-dourado text-lg mr-2">⭐</span> O Natal é a única época do ano em que é legal comer sobremesa antes da refeição principal.</li>
+                        <li class="flex items-start"><span class="text-dourado text-lg mr-2">⭐</span> Eu pedi ao Papai Noel para me trazer paciência neste Natal. Ele ainda não me respondeu.</li>
+                        <li class="flex items-start"><span class="text-dourado text-lg mr-2">⭐</span> Você sabe que está ficando mais velha quando o Papai Noel está parecendo mais jovem!</li>
+                        <li class="flex items-start"><span class="text-dourado text-lg mr-2">⭐</span> O que engorda não é o que você come no Natal, mas o que você come entre o Ano Novo e o Natal.</li>
+                        <li class="flex items-start"><span class="text-dourado text-lg mr-2">⭐</span> Pensei em fazer um amigo secreto, mas prefiro que cada um deposite um Pix na minha conta.</li>
+                        <li class="flex items-start"><span class="text-dourado text-lg mr-2">⭐</span> A única coisa que quero para o Natal é que a minha lista de presentes seja mais curta que a de resoluções.</li>
+                        <li class="flex items-start"><span class="text-dourado text-lg mr-2">⭐</span> O bom do Natal é que posso usar roupas largas e ninguém percebe o que aconteceu com a dieta.</li>
+                        <li class="flex items-start"><span class="text-dourado text-lg mr-2">⭐</span> Eu gostaria de poder trocar meu saldo bancário com o peso que ganho no Natal. Seria um ótimo negócio!</li>
+                    </ul>
+                </div>
+
+                <!-- Curiosidades Engraçadas (5 itens) -->
+                <div class="bg-red-50 p-6 rounded-xl shadow-md border-l-4 border-vermelho" id="curiosidades">
+                    <h3 class="text-2xl font-semibold text-vermelho mb-4">5 Curiosidades Engraçadas do Natal</h3>
+                    <ul class="space-y-3 list-none p-0">
+                        <li class="flex items-start"><span class="text-verde text-lg mr-2">🎁</span> Na Catalunha (Espanha), existe um boneco que defeca, o *Caganer*, que é colocado nos presépios para trazer prosperidade!</li>
+                        <li class="flex items-start"><span class="text-verde text-lg mr-2">🎁</span> Originalmente, a música "Jingle Bells" foi escrita para o Dia de Ação de Graças, e não para o Natal.</li>
+                        <li class="flex items-start"><span class="text-verde text-lg mr-2">🎁</span> No Japão, comer frango frito de fast-food (KFC) na véspera de Natal se tornou uma tradição popular!</li>
+                        <li class="flex items-start"><span class="text-verde text-lg mr-2">🎁</span> As renas do Papai Noel são, em sua maioria, fêmeas, pois os machos perdem seus chifres no inverno.</li>
+                        <li class="flex items-start"><span class="text-verde text-lg mr-2">🎁</span> Na Idade Média, era comum ter galhos de visco no lar durante o Natal para afastar espíritos malignos.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. SEÇÃO DE ROUPAS NATALINAS -->
+        <section id="roupas" class="mb-16 bg-white p-8 rounded-xl shadow-xl border border-dourado/70">
+            <h2 class="text-3xl font-bold text-center text-vermelho mb-10 border-b-4 border-dourado pb-3">Coleção de Roupas Natalinas</h2>
+            
+            <div class="flex flex-col lg:flex-row items-center gap-8">
+                <div class="lg:w-1/2">
+                    <img src="https://placehold.co/600x400/008000/ffffff?text=Roupas+Tematicas" alt="Roupas e Suéteres de Natal" class="rounded-lg shadow-lg w-full">
+                </div>
+                <div class="lg:w-1/2 text-center lg:text-left">
+                    <h3 class="text-2xl font-bold text-verde mb-4">Vista o Espírito Festivo!</h3>
+                    <p class="text-gray-700 mb-6">
+                        De suéteres aconchegantes com temas de renas e Papai Noel a pijamas familiares combinando e acessórios elegantes, temos tudo o que você precisa para tornar sua celebração ainda mais alegre e fotogênica.
+                    </p>
+                    <p class="text-lg font-semibold text-vermelho mb-6">
+                        Aproveite 20% de desconto na compra de qualquer conjunto familiar!
+                    </p>
+                    <a href="#" onclick="alert('Redirecionando para a seção de Roupas!')" class="inline-block bg-vermelho text-white font-bold py-3 px-8 rounded-full hover:bg-verde transition duration-300 shadow-lg">
+                        Compre Agora
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="bg-verde text-white p-6 text-center">
+        <p>Feliz Natal e Boas Festas! | Magia Natalina &copy; 2025</p>
+    </footer>
+
+</body>
+</html>
